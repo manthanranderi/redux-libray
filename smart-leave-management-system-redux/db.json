@@ -1,0 +1,40 @@
+{
+  "leaves": [
+    {
+      "name": "manthan",
+      "type": "Sick",
+      "start": "2026-03-10",
+      "end": "2026-03-18",
+      "reason": "tour enjoy",
+      "status": "Approved",
+      "id": 2
+    },
+    {
+      "name": "jainish",
+      "type": "Casual",
+      "start": "2026-03-25",
+      "end": "2026-03-26",
+      "reason": "dhurandhar2 movie watch",
+      "status": "Rejected",
+      "id": 3
+    },
+    {
+      "name": "megh",
+      "type": "Half-Day",
+      "start": "2026-03-24",
+      "end": "2026-03-24",
+      "reason": "health issue",
+      "status": "Approved",
+      "id": 4
+    },
+    {
+      "name": "kush",
+      "type": "Emergency",
+      "start": "2026-03-07",
+      "end": "2026-03-14",
+      "reason": "personal issue\n",
+      "status": "Pending",
+      "id": 5
+    }
+  ]
+}
